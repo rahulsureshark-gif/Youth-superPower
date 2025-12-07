@@ -35,7 +35,7 @@ const mockResponses = {
 };
 
 function getRandomMockResponse(category) {
-  const responses = mockResponses[category];
+  const responses = mockResponses[category] || mockResponses['career']; // Fallback to career if invalid category
   return responses[Math.floor(Math.random() * responses.length)];
 }
 
