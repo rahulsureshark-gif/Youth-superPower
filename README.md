@@ -1,4 +1,9 @@
 # Youth SuperPower 🚀
+**Vercel: https://youth-super-power.vercel.app/
+🔐 Demo Login Credentials
+⚠️ Only for testing. Do NOT use in production.
+Email: rahul@gmail.com  
+Password: rahul@2004**
 
 **AI Co-Pilot for Youth Empowerment**
 
