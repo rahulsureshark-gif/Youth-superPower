@@ -1,6 +1,6 @@
 import OpenAI from 'openai';
 
-// Initialize OpenAI client with Emergent Universal Key
+// Initialize OpenAI client
 const openai = new OpenAI({
   apiKey: process.env.OPENAI_API_KEY,
   dangerouslyAllowBrowser: false, // Keep API calls server-side only
